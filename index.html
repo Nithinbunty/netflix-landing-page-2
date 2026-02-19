@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - Watch TV Shows Online, Watch Movies Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">NETFLIX</div>
+        <button class="signin-btn" onclick="window.location.href='login.html'">Sign In</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>Unlimited movies, TV shows, and more</h1>
+            <p>Watch anywhere. Cancel anytime.</p>
+            <p class="cta-text">Ready to watch? Enter your email to create or restart your membership.</p>
+            <div class="email-signup">
+                <input type="email" id="hero-email-input" placeholder="Email address" required>
+                <button class="get-started-btn"
+                    onclick="const email = document.getElementById('hero-email-input').value; window.location.href='signup.html?email=' + encodeURIComponent(email)">Get
+                    Started ›</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Sections -->
+    <main class="content-container">
+
+        <!-- Row 1 -->
+        <section class="movie-row">
+            <h2 class="row-title">Trending Now</h2>
+            <div class="row-posters" id="row-1">
+                <!-- Trending Now Movies -->
+                <div class="poster poster-large">
+                    <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=500&auto=format&fit=crop&q=60"
+                        alt="Red Notice">
+                    <span class="movie-title">Red Notice</span>
+                </div>
+                <div class="poster poster-large">
+                    <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500&auto=format&fit=crop&q=60"
+                        alt="Stranger Things">
+                    <span class="movie-title">Stranger Things</span>
+                </div>
+                <div class="poster poster-large">
+                    <img src="https://images.unsplash.com/photo-1514539079130-25950c84af65?w=500&auto=format&fit=crop&q=60"
+                        alt="The Witcher">
+                    <span class="movie-title">The Witcher</span>
+                </div>
+                <div class="poster poster-large">
+                    <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cd4?w=500&auto=format&fit=crop&q=60"
+                        alt="Squid Game">
+                    <span class="movie-title">Squid Game</span>
+                </div>
+                <div class="poster poster-large">
+                    <img src="https://images.unsplash.com/photo-1541963463532-d68292c34b19?w=500&auto=format&fit=crop&q=60"
+                        alt="Dune">
+                    <span class="movie-title">Dune</span>
+                </div>
+                <div class="poster poster-large">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop&q=60"
+                        alt="Black Mirror">
+                    <span class="movie-title">Black Mirror</span>
+                </div>
+                <div class="poster poster-large">
+                    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500&auto=format&fit=crop&q=60"
+                        alt="Arcane">
+                    <span class="movie-title">Arcane</span>
+                </div>
+                <div class="poster poster-large">
+                    <img src="https://images.unsplash.com/photo-1505775561242-727b7fba20f0?w=500&auto=format&fit=crop&q=60"
+                        alt="Money Heist">
+                    <span class="movie-title">Money Heist</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Row 2 -->
+        <section class="movie-row">
+            <h2 class="row-title">New Releases</h2>
+            <div class="row-posters">
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1596727147705-54a9d09f257a?w=500&auto=format&fit=crop&q=60"
+                        alt="The Gray Man">
+                    <span class="movie-title">The Gray Man</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1579566346927-c68383817a25?w=500&auto=format&fit=crop&q=60"
+                        alt="Extraction 2">
+                    <span class="movie-title">Extraction 2</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=500&auto=format&fit=crop&q=60"
+                        alt="Glass Onion">
+                    <span class="movie-title">Glass Onion</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500&auto=format&fit=crop&q=60"
+                        alt="Rebel Moon">
+                    <span class="movie-title">Rebel Moon</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e63?w=500&auto=format&fit=crop&q=60"
+                        alt="Leave the World Behind">
+                    <span class="movie-title">Leave the World Behind</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659?w=500&auto=format&fit=crop&q=60"
+                        alt="Damsel">
+                    <span class="movie-title">Damsel</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=500&auto=format&fit=crop&q=60"
+                        alt="Heart of Stone">
+                    <span class="movie-title">Heart of Stone</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Row 3 -->
+        <section class="movie-row">
+            <h2 class="row-title">Action Thrillers</h2>
+            <div class="row-posters">
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1635805737707-575885ab0820?w=500&auto=format&fit=crop&q=60"
+                        alt="Lupin">
+                    <span class="movie-title">Lupin</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=500&auto=format&fit=crop&q=60"
+                        alt="Peaky Blinders">
+                    <span class="movie-title">Peaky Blinders</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=500&auto=format&fit=crop&q=60"
+                        alt="The Night Agent">
+                    <span class="movie-title">The Night Agent</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1542204165-65926c4fa08c?w=500&auto=format&fit=crop&q=60"
+                        alt="Vikings">
+                    <span class="movie-title">Vikings</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1614726365723-49cfae968ec3?w=500&auto=format&fit=crop&q=60"
+                        alt="Bodyguard">
+                    <span class="movie-title">Bodyguard</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1563198804-b387c8b03048?w=500&auto=format&fit=crop&q=60"
+                        alt="Narcos">
+                    <span class="movie-title">Narcos</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1559583109-3e79eb8fa668?w=500&auto=format&fit=crop&q=60"
+                        alt="Breaking Bad">
+                    <span class="movie-title">Breaking Bad</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Row 4 -->
+        <section class="movie-row">
+            <h2 class="row-title">Sci-Fi & Fantasy</h2>
+            <div class="row-posters">
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1506318137071-a8bcbf6755dd?w=500&auto=format&fit=crop&q=60"
+                        alt="Dark">
+                    <span class="movie-title">Dark</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?w=500&auto=format&fit=crop&q=60"
+                        alt="Black Mirror">
+                    <span class="movie-title">Black Mirror</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1542359570-36691c893b8e?w=500&auto=format&fit=crop&q=60"
+                        alt="Altered Carbon">
+                    <span class="movie-title">Altered Carbon</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1618331835717-801e976710b2?w=500&auto=format&fit=crop&q=60"
+                        alt="Love Death + Robots">
+                    <span class="movie-title">Love Death + Robots</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1627845348820-22cba2713917?w=500&auto=format&fit=crop&q=60"
+                        alt="Shadow and Bone">
+                    <span class="movie-title">Shadow and Bone</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1520034475321-cbe63696469a?w=500&auto=format&fit=crop&q=60"
+                        alt="The Sandman">
+                    <span class="movie-title">The Sandman</span>
+                </div>
+                <div class="poster">
+                    <img src="https://images.unsplash.com/photo-1550100136-e074fa43d8d8?w=500&auto=format&fit=crop&q=60"
+                        alt="Sense8">
+                    <span class="movie-title">Sense8</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Questions? Call 000-800-040-1843</p>
+        <div class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Help Centre</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy</a>
+            <a href="#">Cookie Preferences</a>
+            <a href="#">Corporate Information</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
